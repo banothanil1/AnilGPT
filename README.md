@@ -61,7 +61,7 @@ Optional for deployment:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/entbappy/AnilGPT.git
+git clone https://github.com/banothanil1/AnilGPT.git
 ```
 
 ### 2. Navigate to the project directory
