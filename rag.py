@@ -44,7 +44,7 @@ def read_file_text(file_path: str) -> str:
     if suffix == ".docx":
         return docx2txt.process(file_path)
 
-    if suffix in [".txt", ".md", ".py", ".csv"]:
+    if suffix in [".txt", ".md", ".py", ".csv",".xlsx"]:
         return path.read_text(encoding="utf-8", errors="ignore")
 
     raise ValueError("Unsupported file type. Upload PDF, DOCX, TXT, MD, PY, or CSV.")
